@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Final Test</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: #eef1f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .cv-container {
+            width: 800px;
+            min-height: 1130px;
+            background-color: #ffffff;
+            display: flex;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .Blue-left-columm {
+            width: 35%;
+            background-color: #3b5ca9;
+            color: #ffffff;
+            padding: 40px 25px; 
+            flex-direction: column;
+            align-items: center; 
+        }
+        .Avatar-profile {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .Avatar-img {
+            width: 180px;
+            height: 220px;
+            border-radius: 30px;
+            object-fit: cover;
+            background-color: #ddd;
+        }
+
+        .Blue-left-section {
+            width: 100%; 
+            margin-bottom: 35px;
+        }
+        
+        .Blue-left-section h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            text-align: left; 
+        }
+
+        .Contact-list, .Skills-list {
+            list-style: none;
+            padding: 0;
+            width: 200px; 
+            margin: 0 auto; 
+        }
+
+        .Contact-list li, .Skills-list li {
+            position: relative;
+            padding-left: 20px; 
+            text-align: left;
+            color: white;
+        }
+        
+        .Contact-list li::before, .Skills-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0; 
+            color: white;
+            font-size: 14px;
+        }
+        
+        .Contact-list li {
+            font-size: 12px;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .Contact-list li::before { 
+            top: 2px; 
+        }
+
+        .Contact-list li strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 2px;
+        }
+        
+        .Skills-list li {
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+        
+        .Skills-list li::before { 
+            top: 0; 
+        }
+        
+        .Expertise-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 12px;
+        }
+
+        .Expertise-list span {
+           margin-bottom: 5px;
+           text-align: center;
+        }
+
+        .Information-right-columm {
+            width: 65%;
+            padding: 60px 50px;
+            color: #333333;
+        }
+
+        .Infor-Name {
+           padding-bottom: 10px;
+            margin-bottom: 50px;
+        }
+
+        .Infor-Name h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #2c3e6b;
+            line-height: 0.9;
+            text-transform: uppercase;
+        }
+
+        .Infor-Name h2 {
+            font-size: 42px;
+            font-weight: 300;
+            color: #555555;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .Infor-Name .Infor-title {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: #333;
+            text-transform: uppercase;
+        }
+        .About-me {
+            text-transform: uppercase;
+            font-size: 14px;
+            margin-bottom: 30px;
+            padding-top: 65px;
+        }
+        .About-me p {
+            font-size: 13px;
+            text-transform: none;
+            padding-top: 20px;
+            letter-spacing: normal;
+        }
+        .About-me-section {
+            padding-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .About-me-section h3 {
+            font-size: 15px;
+            text-transform: uppercase;
+            color: #000;
+            margin-bottom: 20px;
+            font-weight: 700;
+            
+        }
+
+        .About-me-section p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.6;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .Infor-desc-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+
+        .Info-title {
+            font-weight: 700;
+            color: #444;
+        }
+
+        .Info-date {
+            color: #777;
+        }
+
+        .Infor-desc-sub {
+            font-style: italic;
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .Infor-desc {
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="Blue-left-columm">
+            <div class="Avatar-profile">
+                <img class="Avatar-img" src="Amanda-Cassie.png" alt="Amanda Cassie">
+            </div>
+            <div class="Blue-left-section">
+                <h3>Contact</h3>
+                <ul class="Contact-list">
+                    <li>
+                        <strong>Phone</strong>
+                        +62 85 743041777
+                    </li>
+                    <li>
+                        <strong>Email</strong>
+                        youremail@mail.com
+                    </li>
+                    <li>
+                        <strong>Address</strong>
+                        Distric, City - Country
+                    </li>
+                </ul>
+            </div>
+            <div class="Blue-left-section">
+                <h3>Expertise</h3>
+                <div class="Expertise-list">
+                    <span>Ms Word</span>
+                    <span>Ms Word</span>
+                    <span>Ms Excel</span>
+                    <span>Ms Excel</span>
+                    <span>Photoshop</span>
+                    <span>Photoshop</span>
+                    <span>Illustrator</span>
+                    <span>Illustrator</span>
+                    <span>Corel Draw</span>
+                    <span>Name</span>
+                </div>
+            </div>
+            <div class="Blue-left-section">
+                <h3>Personal Skill</h3>
+                <ul class="Skills-list">
+                    <li>Public Speaking</li>
+                    <li>Financial Management</li>
+                    <li>Creative Idea</li>
+                    <li>Project Manager</li>
+                    <li>Directer</li>
+                </ul>
+            </div>
+        </div>
+        <div class="Information-right-columm">
+            <div class="Infor-Name">
+                <h1>Amanda</h1>
+                <h2>Cassie</h2>
+                <div class="title">Web Developer</div>
+            </div>
+
+            <div class="About-me">
+                <h3>About Me</h3>
+                <p>Write your profile, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore quis magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation.</p>
+            </div>
+
+            <div class="About-me-section">
+                <h3>Education</h3>
+                <div class="Infor-desc">
+                    <div class="Infor-desc-section">
+                        <span class="Info-title">BACHELOR OF DESIGN</span>
+                        <span class="Info-date">2012 - 2015</span>
+                    </div>
+                    <div class="Infor-desc-sub">University / Collage / Institute</div>
+                </div>
+                <div class="Infor-desc">
+                    <div class="Infor-desc-section">
+                        <span class="Info-title">BACHELOR OF DESIGN</span>
+                        <span class="Info-date">2012 - 2015</span>
+                    </div>
+                    <div class="Infor-desc-sub">University / Collage / Institute</div>
+                </div>
+            </div>
+
+             <div class="About-me-section">
+                <h3>Work Experience</h3>
+                <div class="Infor-desc">
+                    <div class="Infor-desc-section">
+                        <span class="Info-title">JOB TITLE</span>
+                        <span class="Info-date">2012 - 2015</span>
+                    </div>
+                    <div class="Infor-desc-sub">COMPANY NAME</div>
+                    <P>Definition about your job. Lorem ipsum dolor sit amet, de consectetuer set adipiscing elit, sed dolore magna</P>
+                </div>
+                <div class="Infor-desc">
+                    <div class="Infor-desc-section">
+                        <span class="Info-title">JOB TITLE</span>
+                        <span class="Info-date">2012 - 2015</span>
+                    </div>
+                    <div class="Infor-desc-sub">COMPANY NAME</div>
+                    <P>Definition about your job. Lorem ipsum dolor sit amet, de consectetuer set adipiscing elit, sed dolore magna</P>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
